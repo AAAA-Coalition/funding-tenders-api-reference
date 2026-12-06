@@ -1,0 +1,31 @@
+{
+  "title": "EU Funding & Tenders Portal: unofficial API reference",
+  "upload_type": "software",
+  "description": "<p>Field-tested reference to the EU Funding &amp; Tenders Portal search and data APIs (SEDIA): endpoints, request shape, response structure, a metadata field dictionary per content type, measured pitfalls and dependency-free Python examples. Code under MIT, documentation under CC BY 4.0. Not affiliated with the European Commission.</p><p>Source: <a href=\"https://github.com/AAAA-Coalition/funding-tenders-api-reference\">https://github.com/AAAA-Coalition/funding-tenders-api-reference</a></p>",
+  "creators": [
+    {
+      "name": "AAAA Coalition"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "eu-funding",
+    "funding-and-tenders",
+    "sedia",
+    "horizon-europe",
+    "erasmus-plus",
+    "api-reference",
+    "open-data",
+    "research-funding"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/AAAA-Coalition/funding-tenders-api-reference",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}
