@@ -51,6 +51,14 @@ Checked on 2026-11-30 with `gh search repos` and the GitHub API. Existing public
 They document *how to call* the endpoints. This reference adds what they leave out: the **measured pitfalls** (array-valued metadata, the empty fields on call records, two identifiers that return an empty 200 when mixed up, a data path that answered 404 on the day we tested it), a field dictionary per content type, and dependency-free examples run against the live portal.
 <!-- /aaaa-os:bloc pub12-01-reference-api -->
 
+<!-- aaaa-os:bloc pub12-06-guide-terrain -->
+## Field guide (December 2026)
+
+[guides/reading-the-portal-through-its-api.md](guides/reading-the-portal-through-its-api.md) explains, in article form, the four traps you meet when you read the portal through its API (an empty request body, array-valued metadata, country and TRL that are not fields, rate limiting that looks like "no results") plus the two-identifier trap, and ends with a six-point checklist before trusting a result.
+
+**Prior art and delta.** Checked on 2026-11-30 with `gh search repos`: [ajruben/sedia-api-fetchers](https://github.com/ajruben/sedia-api-fetchers) and [MichelNivard/eu-grants-feed](https://github.com/MichelNivard/eu-grants-feed) show working code against the same search back end. Neither explains why a correct-looking script returns nothing; this guide is about exactly that, with each trap dated and reproducible.
+<!-- /aaaa-os:bloc pub12-06-guide-terrain -->
+
 ## Licence
 
 - Code examples (`examples/`): **MIT**.
